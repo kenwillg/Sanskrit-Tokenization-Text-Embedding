@@ -2,6 +2,11 @@
 
 Tugas individu NLP Week 3: membangun pipeline pemrosesan teks dari awal, mulai dari pengumpulan korpus hingga analisis embedding.
 
+## Dikerjakan oleh:
+Nama: Kenneth William Gunawan
+NIM: 2310101008
+GitHub Link: https://github.com/kenwillg/Sanskrit-Tokenization-Text-Embedding
+
 ## Corpus
 
 - **Bahasa**: Sanskrit (Romanized/IAST transliteration)
@@ -13,6 +18,7 @@ Tugas individu NLP Week 3: membangun pipeline pemrosesan teks dari awal, mulai d
 ### 1. Corpus Collection ✅
 - File: `raw_corpus.txt`
 - Korpus teks mentah Āṅgirasasmṛti dalam transliterasi IAST
+- Sumber: https://github.com/OliverHellwig/sanskrit/blob/master/corpus/GRETIL/sa_AGgirasasmRti.txt
 
 ### 2. Text Cleaning ✅
 - Script: `clean_corpus.py`
